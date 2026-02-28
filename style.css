@@ -1,0 +1,46 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    background-color:pink;
+    padding-top: 40px;
+}
+
+h1{
+    margin-bottom: 20px;
+    color: blanchedalmond;
+}
+
+img {
+    width: 400px;
+    max-width: 90%;
+    margin: 20px 0;
+}
+
+p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: azure;
+    color:black;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover {
+    background-color: gray;
+}
+
+.hidden {
+    display: none;
+}
+
+#endMessage {
+    margin-top: 20px;
+    font-weight: bold;
+    color:black;
+}
